@@ -2,8 +2,8 @@
 
 Please select a category below to view frequently asked questions for CBECC-Com.
 
-1. [Compliance Software](FAQ-Pages/Compliance-Software.md)
-2. [Exceptional Design Compliance](FAQ-Pages/Exceptional-Design-Compliance.md)
+1. [Compliance Software](FAQ/Sub-FAQ-Pages/Compliance-Software.md)
+2. [Exceptional Design Compliance](Sub-FAQ-Pages/Exceptional-Design-Compliance.md)
 3. [Quick Analysis](FAQ-Pages/Quick-Analysis.md)
 4. [Support/Training](FAQ-Pages/Support-Training.md)
 5. [General](FAQ-Pages/General.md)
