@@ -4,30 +4,30 @@
 - **Q:** I don't like the requirements to import 3-D geometry into CBECC-Com. What alternatives do I have for this purpose?
     - **A:** The 2013 Standards have new requirements for mandatory and prescriptive daylit areas and daylighting controls. The only way to correctly calculate the specific building requirements for daylighting is to use _Detailed Geometry_ Method (3D geometry). The Energy Commission does not have the extensive resources that it would require to build a comprehensive user interface to describe 3D building geometry. Instead, we are leveraging other open source software solutions to translate 3D geometry into CBECC-Com. We have demonstrated that this approach works during the first training session on November 19, 2013. Relevant training materials will be made available through our Training/FAQ section at the software download site.
 
-Alternatively if you do not want to use the _Detailed Geometry_ Method, CBECC-Com allows you to model your project using the _Simplified Geometry_ Method. The _Simplified Geometry_ option within CBECC-Com graphical user interface (GUI) allows users to create a building model without specifying coordinates in space for building surfaces such as walls, roofs, and fenestration. The GUI allows a user to create building objects (surfaces) and their child objects by defining the characteristics that define that object without having to use any drawing tools such as SketchUp (with the OpenStudio plug-in). The inputs to define the building envelope components require the user to have detailed take-offs from the construction drawings for each of those components
+        Alternatively if you do not want to use the _Detailed Geometry_ Method, CBECC-Com allows you to model your project using the _Simplified Geometry_ Method. The _Simplified Geometry_ option within CBECC-Com graphical user interface (GUI) allows users to create a building model without specifying coordinates in space for building surfaces such as walls, roofs, and fenestration. The GUI allows a user to create building objects (surfaces) and their child objects by defining the characteristics that define that object without having to use any drawing tools such as SketchUp (with the OpenStudio plug-in). The inputs to define the building envelope components require the user to have detailed take-offs from the construction drawings for each of those components.
 
 - **Q:** Are are any limitations to the _Simplified Geometry_ approach?
     - **A:** Yes, _Simplified Geometry_ method does not have capability to model impacts of daylighting and shading devices. Note: Capability to model shading devices will be included for _Simplified Geometry_ in CBECC-Com v3b and later.
 
 - **Q:** When I model a building using _Simplified Geometry_, what building surfaces do I need to include?
     - **A:** When developing a mode using the _Simplified Geometry_ approach, the following requirements and recommendations for creating a valid model should be kept in mind:
-All exterior surfaces must be modeled
-All interior surfaces separating conditioned from unconditioned spaces must be modeled
-Floors must be modeled for all spaces, including floors between conditioned spaces
-If surfaces between spaces are included, the translation will create the corresponding surface in the adjacent space
-It is not necessary to include interior walls between conditioned spaces, but it is allowed and the additional thermal mass may affect model results
+        1. All exterior surfaces must be modeled
+        2. All interior surfaces separating conditioned from unconditioned spaces must be modeled
+        3. Floors must be modeled for all spaces, including floors between conditioned spaces
+        4. If surfaces between spaces are included, the translation will create the corresponding surface in the adjacent space
+        5. It is not necessary to include interior walls between conditioned spaces, but it is allowed and the additional thermal mass may affect model results
 
 - **Q:** What options are available for importing geometry from other tools? Can I import a Revit model? Can I import gbXML? What if I have an existing EnergyPlus idf file?
     - **A:** OpenStudio will import gbXML files, which can then be exported as SDD XML for use in CBECC. EnergyPlus idf files can similarly be imported to OpenStudio for export as SDD files. Revit can export gbXML files, but the Revit model must be carefully developed for use in an energy model. gbXML files exported from Revit often have numerous problems which makes their use problematic.
 
 - **Q:** How do I specify at grade surfaces and below grade surfaces in the Open Studio Plugin?
     - **A:** If the project has below grade surfaces that form a basement or at grade surfaces that form a slab, the following steps should be taken in the Open Studio Plugin to prepare the model for CBECC-Com:
-In OpenStudio using the Inspector tool, under Constructions, create a new CfactorUndergroundWall and/or a new FfactorGroundFloor (there is no need to fill in the Construction details for these because they will need to be entered into CBECC-Com later)
-Double click on the model / space that has the below/at grade surfaces
-Select one of the below grade or at grade surfaces
-In the Inspector tool the OS:Surface dialogue box for the surface you have selected will come up on the right panel
-Set the Outside Boundary Condition to Ground, Sun Exposure to NoSun, Wind Exposure to NoWind, and assign the appropriate Cfactor or Ffactor construction that you just created to the the surface's Construction Name
-Repeat steps 3-6 for the remaining below / at grade surfaces.
+        1. In OpenStudio using the Inspector tool, under Constructions, create a new CfactorUndergroundWall and/or a new FfactorGroundFloor (there is no need to fill in the Construction details for these because they will need to be entered into CBECC-Com later)
+        2. Double click on the model / space that has the below/at grade surfaces
+        3. Select one of the below grade or at grade surfaces
+        4. In the Inspector tool the OS:Surface dialogue box for the surface you have selected will come up on the right panel
+        5. Set the Outside Boundary Condition to Ground, Sun Exposure to NoSun, Wind Exposure to NoWind, and assign the appropriate Cfactor or Ffactor construction that you just created to the the surface's Construction Name
+        6. Repeat steps 3-6 for the remaining below / at grade surfaces.
 
 - **Q:** Right now any floor in a building can have a multiplier. This does not seem accurate if you can have a roof level with a multiplier or a ground level with a multiplier.
     - **A:** As with any building energy simulation tool, it is up to the modeler to provide an accurate representation of the modeled building.

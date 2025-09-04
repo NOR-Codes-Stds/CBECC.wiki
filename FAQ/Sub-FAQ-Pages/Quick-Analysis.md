@@ -42,33 +42,33 @@
 - **Q:** If I am doing envelope only or envelope and lighting only compliance do I need to specify the HVAC system?
     - **A:** When doing either of these, you need to specify the building geometry and the building spaces. All spaces need to be assigned a space function. If doing envelope and lighting compliance (NewEnvelopeAndLighting selected for the Compliance Type on the Project input screen) you need to input the details of the proposed lighting design. If doing envelope only compliance (Compliance Type set to NewEnvelope) then the default lighting power density data for the space functions should be left in the model since any user entries will be replaced.
 
-In either case, you do not need to specify any HVAC systems. However, you do need to add Thermal Zones on the Mechanical tab, and assign spaces to thermal zones. Thermal zones are required to allow the rules to assign HVAC equipment for the proposed and baseline models.
+        In either case, you do not need to specify any HVAC systems. However, you do need to add Thermal Zones on the Mechanical tab, and assign spaces to thermal zones. Thermal zones are required to allow the rules to assign HVAC equipment for the proposed and baseline models.
 
-When compliance analysis is performed, the proposed model will use the user specified envelope. For envelope only compliance, the proposed and baseline models will use identical interior loads, using the default values assigned to the space functions being used. For envelope and lighting compliance, the baseline will use the default lighting power while the proposed model will include the user supplied lighting system. For both compliance types, the HVAC system type will be the same. The rules used to define and size the baseline system for a complete building analysis will be used for both the baseline and proposed models. Sizing of the proposed may be different due to differences in heating and cooling loads due to differences in the envelope and lighting systems.
+        When compliance analysis is performed, the proposed model will use the user specified envelope. For envelope only compliance, the proposed and baseline models will use identical interior loads, using the default values assigned to the space functions being used. For envelope and lighting compliance, the baseline will use the default lighting power while the proposed model will include the user supplied lighting system. For both compliance types, the HVAC system type will be the same. The rules used to define and size the baseline system for a complete building analysis will be used for both the baseline and proposed models. Sizing of the proposed may be different due to differences in heating and cooling loads due to differences in the envelope and lighting systems.
 
 - **Q:** I am doing an alteration project. How do I find out the correct assignment of "Status" for the various building components?
     - **A:** A: Status only affects the baseline model, the proposed model is modeled as it is designed.
 
-Use the "Altered" status for the following situations:
-- New window that replaces an existing window
-- New wall that replaces an existing wall
-- Modification to an existing wall that changes thermal performance
-- Lighting system modifications that do not increase lighting power
+        Use the "Altered" status for the following situations:
+        - New window that replaces an existing window
+        - New wall that replaces an existing wall
+        - Modification to an existing wall that changes thermal performance
+        - Lighting system modifications that do not increase lighting power
 
-HVAC - not applicable
-- Use the "Existing" status for the following situation:
-- Unchanged windows
-- Walls that are unchanged or have only cosmetic changes
-- Unchanged lighting systems
-- Unchanged HVAC components
+        HVAC - not applicable
+        - Use the "Existing" status for the following situation:
+        - Unchanged windows
+        - Walls that are unchanged or have only cosmetic changes
+        - Unchanged lighting systems
+        - Unchanged HVAC components
 
-Use the "New" status for the following situations:
-- Window that increases window area
-- Walls that increase building floor area
-- Lighting systems that increase lighting power
-- Added or replaced HVAC components
+        Use the "New" status for the following situations:
+        - Window that increases window area
+        - Walls that increase building floor area
+        - Lighting systems that increase lighting power
+        - Added or replaced HVAC components
 
-For HVAC systems, "Altered" does not apply since the rules are not able to mix new and existing components in a single system for the baseline. An HVAC system in the baseline must be entirely new or entirely existing.
+        For HVAC systems, "Altered" does not apply since the rules are not able to mix new and existing components in a single system for the baseline. An HVAC system in the baseline must be entirely new or entirely existing.
 
 - **Q:** If my building has multiple identical floors, what is the best way to replicate the floors quickly in CBECC-Com?
     - **A:** On the envelope tab of CBECC-Com, create a new Story or open an existing Story within the Building. In the Building Story window, there is a Story Multiplier that by default is set to 1. Increasing this value to the number of floors that need to be replicated will also increase the number of the thermal zones in the building to match. The multiplier will be echoed on the Thermal Zone and Space Data windows and can be used to verify that they are included in the Story that is being replicated

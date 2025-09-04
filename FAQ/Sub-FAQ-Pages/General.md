@@ -50,26 +50,26 @@ When compliance analysis is performed, the proposed model will use the user spec
 - **Q:** I am doing an alteration project. How do I find out the correct assignment of "Status" for the various building components?
     - **A:** A: Status only affects the baseline model, the proposed model is modeled as it is designed.
 
-Use the "Altered" status for the following situations:
-- New window that replaces an existing window
-- New wall that replaces an existing wall
-- Modification to an existing wall that changes thermal performance
-- Lighting system modifications that do not increase lighting power
+        Use the "Altered" status for the following situations:
+        - New window that replaces an existing window
+        - New wall that replaces an existing wall
+        - Modification to an existing wall that changes thermal performance
+        - Lighting system modifications that do not increase lighting power
 
-HVAC - not applicable
-- Use the "Existing" status for the following situation:
-- Unchanged windows
-- Walls that are unchanged or have only cosmetic changes
-- Unchanged lighting systems
-- Unchanged HVAC components
+        HVAC - not applicable
+        - Use the "Existing" status for the following situation:
+        - Unchanged windows
+        - Walls that are unchanged or have only cosmetic changes
+        - Unchanged lighting systems
+        - Unchanged HVAC components
 
-Use the "New" status for the following situations:
-- Window that increases window area
-- Walls that increase building floor area
-- Lighting systems that increase lighting power
-- Added or replaced HVAC components
+        Use the "New" status for the following situations:
+        - Window that increases window area
+        - Walls that increase building floor area
+        - Lighting systems that increase lighting power
+        - Added or replaced HVAC components
 
-For HVAC systems, "Altered" does not apply since the rules are not able to mix new and existing components in a single system for the baseline. An HVAC system in the baseline must be entirely new or entirely existing.
+        For HVAC systems, "Altered" does not apply since the rules are not able to mix new and existing components in a single system for the baseline. An HVAC system in the baseline must be entirely new or entirely existing.
 
 - **Q:** If my building has multiple identical floors, what is the best way to replicate the floors quickly in CBECC-Com?
     - **A:** On the envelope tab of CBECC-Com, create a new Story or open an existing Story within the Building. In the Building Story window, there is a Story Multiplier that by default is set to 1. Increasing this value to the number of floors that need to be replicated will also increase the number of the thermal zones in the building to match. The multiplier will be echoed on the Thermal Zone and Space Data windows and can be used to verify that they are included in the Story that is being replicated

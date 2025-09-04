@@ -1,9 +1,9 @@
 - **Q:** My model is not generating a NRCC PRF01 report (ProjectName ' AnalysisResults-BEES.pdf)
     - **A:** There are 4 possibilities that could be causing this (you must have an internet connection for any of these options to work):
-If the 'ProjectName ' AnalysisResults.xml' is about 8MB or larger in size then please zip (compress) and email your AnalysisResults.xml file and Project file (.cibd) to cbecc.com@energy.ca.gov. CBECC-Com support will generate the compliance report and send it to you.
-If you know that your company has a proxy server; in the CBECC-Com interface, at the top of the task bar select 'Tools' and then 'Program and Analysis Options'. Check 'Use Proxy Server Settings' and enter your proxy address and credentials.
-Be sure that when you double click on Project, at the top of the screen the Generate Report(s): PDF is checked.
-To prompt the software to generate a new NRCC PRF01 report; in the CBECC-Com interface, at the top of the task bar select 'Tools' and then 'View T-24 Compliance Report'.
+        1. If the 'ProjectName ' AnalysisResults.xml' is about 8MB or larger in size then please zip (compress) and email your AnalysisResults.xml file and Project file (.cibd) to cbecc.com@energy.ca.gov. CBECC-Com support will generate the compliance report and send it to you.
+        2. If you know that your company has a proxy server; in the CBECC-Com interface, at the top of the task bar select 'Tools' and then 'Program and Analysis Options'. Check 'Use Proxy Server Settings' and enter your proxy address and credentials.
+        3. Be sure that when you double click on Project, at the top of the screen the Generate Report(s): PDF is checked.
+        4. To prompt the software to generate a new NRCC PRF01 report; in the CBECC-Com interface, at the top of the task bar select 'Tools' and then 'View T-24 Compliance Report'.
 
 
 - **Q:** Should I be connected to the internet to generate the performance complaince report - NRCC-PRF-01-E?
