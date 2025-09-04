@@ -34,7 +34,7 @@
 - **Q:** How can I model Partial Compliance with CBECC-Com?
     - **A:** You can set the Partial Compliance Options in the Project Data Screen by selecting the appropriate compliance option as it relates to your project from the Compliance Type drop-down bar
 
-![Building Model Data](assets/General-Screenshot.png)
+![Building Model Data](FAQ/Sub-FAQ-Pages/assets/General-Screenshot.png)
 
 
 - **Q:** How can I model Exterior Lighting with CBECC-Com to show compliance?

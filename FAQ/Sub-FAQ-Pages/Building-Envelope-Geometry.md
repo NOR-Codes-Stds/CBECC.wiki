@@ -41,20 +41,20 @@ Repeat steps 3-6 for the remaining below / at grade surfaces.
 - **Q:** How do I model a glazed door?
     - **A:** If your door is more than 50% glass, it is considered a glazed door. A glazed door should be represented as a window. If your project uses the _Detailed Geometry_ method, the door can be defined as a Glazed Door in openstudio. For this, create your door then select it, right click and then click Openstudio > SubSurfaceType> Glazed Door as subsurface type as shown in the image. In CBECC-Com this door will appear as a window. Choose Glazed Door as the fenestration construction type while assigning fenestration construction as shown in the image.
 
-![alt text](assets/Building-Envelope-Geometry-CreateDoor.png)
+![alt text](FAQ/Sub-FAQ-Pages/assets/Building-Envelope-Geometry-CreateDoor.png)
 
-![alt text](assets/Building-Envelope-Geometry-BuildingModelData.png)
+![alt text](FAQ/Sub-FAQ-Pages/assets/Building-Envelope-Geometry-BuildingModelData.png)
 
 - **Q:** How can I adjust window areas or window-wall-ratio (WWR) in CBECC-Com?
     - **A:** If your project uses _Simplified Geometry_ method, you can change your window areas by editing them directly in the interface. If your project uses _Detailed Geometry_ method, then you can edit the coordinates that define your window by clicking on Surface Geometry button in the Window Data tab
 
-![alt text](assets/Building-Envelope-Geometry-BuildingModelData-WWR.png)
+![alt text](FAQ/Sub-FAQ-Pages/assets/Building-Envelope-Geometry-BuildingModelData-WWR.png)
 
 
 - **Q:** Is it possible to increase the height of the spaces in my project within the CBECC-Com interface?
     - **A:** If your project uses _Simplified Geometry_ method, you can change the wall areas by editing them directly in the interface. If your project uses _Detailed Geometry_ method, then you can edit the coordinates that define your walls by clicking on Surface Geometry button in the Exterior and Interior Wall Data tabs.
 
-![alt text](assets/Building-Envelope-Geometry-BuildingModelData-SpaceHeight.png)
+![alt text](FAQ/Sub-FAQ-Pages/assets/Building-Envelope-Geometry-BuildingModelData-SpaceHeight.png)
 
 
 - **Q:** When should I specify Interior Walls when using the _Simplified Geometry_ method?

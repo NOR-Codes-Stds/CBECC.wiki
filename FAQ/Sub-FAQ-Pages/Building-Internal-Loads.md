@@ -7,7 +7,7 @@
 - **Q:** How can I claim Power Adjustment Fraction (PAF) credits for the lighting in my space?
     - **A:** In CBECC-Com interior lights can be modelled by either simply specifying the lighting power density, or by building up a detailed lighting system. PAF credits can be claimed only with the InteriorLightingSystem method. Within the Interior Lighting System Data tab, choose the PAF credit type applicable for your lighting system from the drop down menu. The software will auto populate the PAF fraction and adjust the total lighting power based on the selection.
 
-![alt text](assets/BuildingInternalLoads-PAF.png)
+![alt text](FAQ/Sub-FAQ-Pages/assets/BuildingInternalLoads-PAF.png)
 
 
 - **Q:** How can I model lights in my space using the Tailored Lighting Method?

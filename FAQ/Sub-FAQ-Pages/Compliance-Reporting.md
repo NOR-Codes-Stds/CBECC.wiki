@@ -15,7 +15,7 @@ To prompt the software to generate a new NRCC PRF01 report; in the CBECC-Com int
 - **Q:** I am unable to generate the performance compliance report (NRCC-PRF-01-E) since my network proxy settings disallows connection with the external server. How can I fix this?
     - **A:** You can enter your Proxy Server settings by clicking on Tools then Program and Analysis Options and entering your proxy server address and credentials. Please consult your company IT administrator/staff to get these credentials.
 
-![alt text](assets/ComplianceReporting-INI-Settings.png)
+![alt text](FAQ/Sub-FAQ-Pages/assets/ComplianceReporting-INI-Settings.png)
 
 
 - **Q:** My simulation aborted and I closed the error message screen. How can I view errors in my model?
@@ -24,4 +24,4 @@ To prompt the software to generate a new NRCC PRF01 report; in the CBECC-Com int
 - **Q:** How can I generate EnergyPlus output reports?
     - **A:** The default settings of CBECC-Com saves only the .idf file for your proposed and baseline model. If you wish to save detailed EnergyPlus files, click on Tools then Program Analysis and Options and choose the appropriate option from the pull down menu for Storage of Simulation Output as shown in image. When your simulation has completed running, notice that a ProjectName- run folder gets created. Within this folder reside the sub-folders named ap and ab. EnergyPlus files for the Proposed model are located within the ap folder and Baseline Model within the ab folder.
 
-![alt text](assets/ComplianceReporting-INI-EP-Output.png)
+![alt text](FAQ/Sub-FAQ-Pages/assets/ComplianceReporting-INI-EP-Output.png)
