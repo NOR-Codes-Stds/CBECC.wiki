@@ -1,7 +1,7 @@
 - **Q:** Where do I find the blueprint newsletter to help me learn about the Building Efficiency Standards and previous announcements?
     - **A:** Please visit at the web link ( http://www.energy.ca.gov/efficiency/blueprint/ ) for all available blueprint newsletters.
 
-- **Q:** Where do I find the information relating to Building Efficiency Standards and support materials?
+- **Q:** Where do I find the information relating to California Building Energy Efficiency Standards and support materials?
     - **A:** Please visit the California Energy Commission home page for information related to Building Energy Efficiency Standards at https://www.energy.ca.gov/programs-and-topics/programs/building-energy-efficiency-standards
 
 - **Q:** I'm having a problem with CBECC-Res. Who do I contact for help?
