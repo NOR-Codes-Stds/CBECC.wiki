@@ -1,4 +1,4 @@
-- **Q:** Where do I find the past issues of the blueprint newsletter to help me learn about the 2013 Standards and previous announcements?
+- **Q:** Where do I find the blueprint newsletter to help me learn about the Building Efficiency Standards and previous announcements?
     - **A:** Please visit at the web link ( http://www.energy.ca.gov/efficiency/blueprint/ ) for all available blueprint newsletters.
 
 - **Q:** Where do I find the information relating to 2016 Standards and support materials?
