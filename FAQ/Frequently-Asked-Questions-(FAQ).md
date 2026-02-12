@@ -12,3 +12,4 @@ Please select a category below to view frequently asked questions for CBECC-Com.
 10. [[Unmet Load Hours (UMLH)]]
 11. [[Highrise Residential Modeling]]
 12. [[Modeling Large Central Heat-Pump Water Heaters]]
+13. [[Variable Capacity Heat Pump Modeling]]
