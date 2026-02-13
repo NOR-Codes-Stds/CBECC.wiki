@@ -9,7 +9,7 @@
     - **A:** The new modeling method is based on RESNET Publication-003: [Guidelines for Simulating Unitary Air-conditioning and Air-source Heat Pump Equipment](https://www.resnet.us/wp-content/uploads/RESNET-Publication-003-002-S-Baden-edits-4-2-25.pdf) 
 
 - **Q:** What system types are affected by this change?
-    - **A:** The new modeling method applies to all residential and multifamily unitary air conditioners and air-source heat pumps. Including single and variable speed equipment.
+    - **A:** The new modeling method applies to all single and variable speed residential and multifamily unitary air conditioners and air-source heat pumps.
 
 - **Q:** Why is my compliance going down when I switch my heat pump from single to variable speed? I thought variable speed heat pumps performed better than single speed equipment.
     - **A:** To get accurate results from the new model you must enter real (or close to real) rating data. By this, if you enter SEER2 and EER2 ratings based on a single speed cut sheet and then switch the 'Speed' input to 'Variable' you will not get accurate results. To compare variable to single speed performance you need to use SEER2 and EER2 ratings applicable to the type of equipment you're modeling.
