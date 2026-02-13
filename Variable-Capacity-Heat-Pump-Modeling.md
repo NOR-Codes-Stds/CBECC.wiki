@@ -12,4 +12,5 @@
     - **A:** The new modeling method applies to all residential and multifamily unitary air conditioners and air-source heat pumps. Including single and variable speed equipment.
 
 - **Q:** Why is my compliance going down when I switch my heat pump from single to variable speed? I thought variable speed heat pumps performed better than single speed equipment.
+
     - **A:** To get accurate results from the new model you have to enter real (or close to real) rating data. By this, if you enter SEER2 and EER2 ratings based on a single speed cut sheet and then switch the 'Speed' input to 'Variable' you will not get accurate results. To compare variable to single speed performance you need to use SEER2 and EER2 ratings applicable to the type of equipment you're modeling.
