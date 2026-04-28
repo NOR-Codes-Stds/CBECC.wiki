@@ -1,4 +1,4 @@
-If you experience any issues with the software, we welcome your feedback to help improve CBECC. Please email your issue to `CBECC@energy.ca.gov`for nonresidential and multifamily issues and to 'CBECC.Res@energy.ca.gov' for single-family residential issues.
+If you experience any issues with the software, we welcome your feedback to help improve CBECC. Please email your issue to 'CBECC@energy.ca.gov' for nonresidential and multifamily issues and to 'CBECC.Res@energy.ca.gov' for single-family residential issues.
 
 Please summarize the issue, using as much detail as possible. Also include the following information when submitting the issue:
 
