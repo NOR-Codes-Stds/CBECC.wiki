@@ -4,4 +4,4 @@ Welcome to the CBECC wiki!
 
 ## [[Submit an Issue]]
 
-## [[Known Issues]]
+## [[Software Limitations and Issues]]
