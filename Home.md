@@ -1,7 +1,1 @@
-Welcome to the CBECC wiki!
-
-## [[Frequently Asked Questions (FAQ)]]
-
-## [[Submit an Issue]]
-
-## [[Software Limitations and Issues]]
+This wiki has been superseded by documentation maintained with the California Energy Commission’s official CBECC project. Visit the **[CBECC wiki](https://github.com/california-energy-commission/CBECC/wiki)** in the **[california-energy-commission/CBECC](https://github.com/california-energy-commission/CBECC)** repository for current pages and FAQs.
